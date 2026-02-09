@@ -1,0 +1,87 @@
+.user-profile {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  background-color: white;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  margin: 20px 0;
+  max-width: 700px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.user-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid #d0d7de;
+  object-fit: cover;
+}
+
+.user-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user-name {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #24292e;
+}
+
+.user-username {
+  margin: 0;
+  font-size: 18px;
+  color: #57606a;
+}
+
+.user-bio {
+  margin: 8px 0;
+  color: #24292e;
+  line-height: 1.5;
+}
+
+.user-stats {
+  display: flex;
+  gap: 24px;
+  margin: 12px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-number {
+  font-size: 20px;
+  font-weight: 600;
+  color: #24292e;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #57606a;
+}
+
+.user-location {
+  margin: 8px 0 0 0;
+  color: #57606a;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .user-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .user-avatar {
+    width: 100px;
+    height: 100px;
+  }
+}
